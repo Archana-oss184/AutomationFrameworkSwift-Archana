@@ -5,7 +5,7 @@
 //  Created by Archana R on 5/4/26.
 //
 
-import XCTest
+/*import XCTest
 
 final class AutomationFrameworkSwiftUITests: XCTestCase {
 
@@ -39,3 +39,19 @@ final class AutomationFrameworkSwiftUITests: XCTestCase {
         }
     }
 }
+*/
+ import XCTest
+
+ final class AutomationFrameworkUITests: XCTestCase {
+
+     let app = XCUIApplication()
+
+     override func setUpWithError() throws {
+         continueAfterFailure = false
+         app.launch()
+     }
+
+     func testAppLaunch() {
+         XCTAssertTrue(app.exists, "App should launch successfully")
+     }
+ }
